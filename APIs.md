@@ -38,3 +38,9 @@ application/json
 - Availability: boolean, true/false
 - TotalQuantity: integer, 該物品總數量
 - AvailableQuantity: integer, 該物品可用數量
+
+
+
+---
+← [Routes](https://github.com/utaipei-sa/reserve.utsa/wiki/Routes)  
+→ [Home](https://github.com/utaipei-sa/reserve.utsa/wiki/Home)  
