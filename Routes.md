@@ -13,7 +13,7 @@
 |   ├── /<item>  => 顯示可借用時段及數量 showing the table of time and quantity
 └── /......
 ```
-## '/api'
+## `/api`
 更多資訊，請見 API 頁面說明  
 For more information, please visit [APIs](https://github.com/utaipei-sa/reserve.utsa/wiki/APIs)
 
