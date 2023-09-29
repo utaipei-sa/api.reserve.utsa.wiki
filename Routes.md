@@ -87,3 +87,7 @@ For more information, please visit [APIs](https://github.com/utaipei-sa/reserve.
       Columns: Time slots
     - 儲存格：多少數量可供借用（工作人員可以看到細節及管理連結）  
       Cells: How many items are available (Staff can watch the detail, including manage link)
+
+---
+← [Overview](https://github.com/utaipei-sa/reserve.utsa/wiki/Overview)  
+→ [APIs](https://github.com/utaipei-sa/reserve.utsa/wiki/APIs)  
