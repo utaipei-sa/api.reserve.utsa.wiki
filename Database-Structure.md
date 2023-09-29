@@ -1,7 +1,7 @@
 Using **MongoDB**  
 
 Database: utsa  
-Collections (Tables):  
+Collections (Tables):
 - `users`
     - _id
     - name
