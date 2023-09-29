@@ -43,4 +43,4 @@ application/json
 
 ---
 ← [Routes](https://github.com/utaipei-sa/reserve.utsa/wiki/Routes)  
-→ [Database Structure](https://github.com/utaipei-sa/reserve.utsa/wiki/DatabaseStructure)  
+→ [Database Structure](https://github.com/utaipei-sa/reserve.utsa/wiki/Database-Structure)  
