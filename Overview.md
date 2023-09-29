@@ -30,5 +30,5 @@ Result: [`http://localhost:3000/`](http://localhost:3000/)
 Welcome and have a pleasant dev journey!
 
 ---
-← [Routes](https://github.com/utaipei-sa/reserve.utsa/wiki/Routes)  
-→ [Home](https://github.com/utaipei-sa/reserve.utsa/wiki/Home)  
+← [Home](https://github.com/utaipei-sa/reserve.utsa/wiki/Home)  
+→ [Routes](https://github.com/utaipei-sa/reserve.utsa/wiki/Routes)  
