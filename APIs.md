@@ -1,4 +1,7 @@
 Still editing. DO NOT FOLLOW THIS DIRECTION!
+How to write the API documentation:
+- [How to Write API Documentation: Best Practices and Examples](https://www.altexsoft.com/blog/api-documentation/)
+- [Salesforce Healthcare API](https://developer.salesforce.com/docs/industries/health/references/clinical_diagnostics?meta=Get%2Bobservations)
 
 # Route Structure
 ```
