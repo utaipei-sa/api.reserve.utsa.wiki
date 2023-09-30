@@ -9,8 +9,8 @@
 ├── /form     => 預約 reserve spaces and items
 ├── /manage/<id> => 編輯或取消預約 edit or cancel the reserve
 ├── /timetable   => 場地及物品清單及連結 spaces and items list
-|   ├── /<space> => 顯示可預約時段 showing what time is available
-|   ├── /<item>  => 顯示可借用時段及數量 showing the table of time and quantity
+│   ├── /<space> => 顯示可預約時段 showing what time is available
+│   ├── /<item>  => 顯示可借用時段及數量 showing the table of time and quantity
 └── /......
 ```
 ## `/api`
