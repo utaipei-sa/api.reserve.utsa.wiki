@@ -10,6 +10,7 @@ It is mainly written in Javascript, using MongoDB, Express.js, Vue.js, and Node.
 以下是一些學習資源：  
 Here are some resources to learn about building the app:
 
+- Passkey: [FIDO Alliance UX Guidelines for Passkey Creation and Sign-ins](https://fidoalliance.org/ux-guidelines-for-passkey-creation-and-sign-ins/)
 - Express.js: [Getting started](https://expressjs.com/en/starter/installing.html)
 
 - Git: [How to write git commit messages](https://wadehuanglearning.blogspot.com/2019/05/commit-commit-commit-why-what-commit.html)
