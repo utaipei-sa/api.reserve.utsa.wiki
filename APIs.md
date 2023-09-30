@@ -3,6 +3,39 @@ How to write the API documentation:
 - [How to Write API Documentation: Best Practices and Examples](https://www.altexsoft.com/blog/api-documentation/)
 - [Salesforce Healthcare API](https://developer.salesforce.com/docs/industries/health/references/clinical_diagnostics?meta=Get%2Bobservations)
 
+# Get Started
+## Authorization
+
+## Call the API
+Base URL: `<Domain name>/api/<API version>/<Resource type>`  
+For example: `utsa.utaipei.edu.tw/api/v1/CheckSpaceAvailability`
+
+# Reservation
+## Summary
+### Get Space Availability
+[GET] `/SpaceAvailability`  
+_Mixes in conditionSearchParams._  
+Retrieves a set of records by using filters.  
+#### Request
+_(examples here)_  
+#### Query parameters
+`space` | string  
+Specifies the ID(name) of the space with the condition.  
+#### Responses
+##### 200
+Request is successful.  
+_(Example here)_  
+###### Body
+Media type: application/json   
+---  
+`startTime` | string  
+_texttexttext_  
+`availability` |   
+
+
+......
+---
+
 # Route Structure
 ```
 /api
@@ -14,6 +47,7 @@ How to write the API documentation:
 │   ├── /
 └── /......
 ```
+
 # API Description
 ## GET `/api/reserve/checkSpaceAvailability/{space}`
 確認場地是否可預約  
