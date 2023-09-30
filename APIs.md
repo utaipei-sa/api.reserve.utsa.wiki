@@ -3,9 +3,9 @@
 /API
 ├── /......
 ├── /Reserve
-|   ├── /CheckSpaceAvailability/{Space}
-|   ├── /CheckItemAvailableQuantity/{Item}
-|   ├── /
+│   ├── /CheckSpaceAvailability/{Space}
+│   ├── /CheckItemAvailableQuantity/{Item}
+│   ├── /
 └── /......
 ```
 # API Description
