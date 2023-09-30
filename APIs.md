@@ -17,10 +17,11 @@ Check whether the specific space is available
 - Space: required, string, 欲查詢場地.
   - StudentActivityCenter: 學生活動中心
   - CinPuBuildingB1Stage: 勤樸樓B1小舞台
-- StartDateTime: string, 時段開始日期時間  
-  ISO 8601 format: `YYYY-MM-DDThh:mm:ss+hh:mm`. For example: `2023-10-02T08:00:00+08:00`
-- Duration: string, 時段持續時間  
-  `hh:mm`. For example: `04:00`
+- TimeSlots： required, Array, 查詢時段
+  - StartDateTime: string, 時段開始日期時間  
+    ISO 8601 format: `YYYY-MM-DDThh:mm:ss+hh:mm`. For example: `2023-10-02T08:00:00+08:00`
+  - Duration: string, 時段持續時間  
+    `hh:mm`. For example: `04:00`
 ### Response
 application/json  
 - Availability: boolean, true/false
