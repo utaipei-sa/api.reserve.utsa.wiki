@@ -9,7 +9,7 @@
 └── /......
 ```
 # API Description
-## `/API/Reserve/CheckSpaceAvailability/{Space}`
+## GET `/API/Reserve/CheckSpaceAvailability/{Space}`
 確認場地是否可預約  
 Check whether the specific space is available  
 ### Parameters
@@ -24,7 +24,7 @@ Check whether the specific space is available
 application/json  
 - Availability: boolean, true/false
 
-## `/API/Reserve/CheckItemAvailableQuantity/{Item}`
+## GET `/API/Reserve/CheckItemAvailableQuantity/{Item}`
 Check how many items are available  
 ### Parameters
 - Item: required, string, 欲查詢物品.
