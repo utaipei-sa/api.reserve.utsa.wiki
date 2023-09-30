@@ -3,8 +3,9 @@
 /API
 ├── /......
 ├── /Reserve
-│   ├── /CheckSpaceAvailability/{Space}
-│   ├── /CheckItemAvailableQuantity/{Item}
+│   ├── [GET] /CheckSpaceAvailability/{Space}
+│   ├── [GET] /CheckItemAvailableQuantity/{Item}
+│   ├── [POST]/NewReserve
 │   ├── /
 └── /......
 ```
@@ -39,6 +40,19 @@ application/json
 - TotalQuantity: integer, 該物品總數量
 - AvailableQuantity: integer, 該物品可用數量
 
+## POST `/API/Reserve/NewReserve`
+Submit a reservation form response
+### Parameters
+- SubmisssionTime: string, 表單送出時間
+- Organization: required, string, 借用單位
+  - Individual: 個人
+- Contact: required, string, 聯絡人姓名
+- DepartmentAndGrade: string, 聯絡人系級
+- Email: required, string, 電子信箱
+- SpaceReservation: required, Array
+- ItemBorrowing: required, Array
+- Note: string, 備註
+### Response
 
 
 ---
