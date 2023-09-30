@@ -5,7 +5,7 @@
 ├── /Reserve
 │   ├── [GET] /CheckSpaceAvailability/{Space}
 │   ├── [GET] /CheckItemAvailableQuantity/{Item}
-│   ├── [POST]/NewReserve
+│   ├── [POST]/NewReservation
 │   ├── /
 └── /......
 ```
@@ -40,10 +40,10 @@ application/json
 - TotalQuantity: integer, 該物品總數量
 - AvailableQuantity: integer, 該物品可用數量
 
-## POST `/API/Reserve/NewReserve`
+## POST `/API/Reserve/NewReservation`
 Submit a reservation form response
 ### Parameters
-- SubmisssionTime: string, 表單送出時間
+- SubmitTime: string, 表單送出時間
 - Organization: required, string, 借用單位
   - Individual: 個人
 - Contact: required, string, 聯絡人姓名
