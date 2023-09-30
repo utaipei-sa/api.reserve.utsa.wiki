@@ -2,17 +2,17 @@ Still editing. DO NOT FOLLOW THIS DIRECTION!
 
 # Route Structure
 ```
-/API
+/api
 ├── /......
-├── /Reserve
-│   ├── [GET] /CheckSpaceAvailability/{Space}
-│   ├── [GET] /CheckItemAvailableQuantity/{Item}
-│   ├── [POST]/NewReservation
+├── /reserve
+│   ├── [GET] /checkSpaceAvailability/{space}
+│   ├── [GET] /checkItemAvailableQuantity/{item}
+│   ├── [POST]/newReservation
 │   ├── /
 └── /......
 ```
 # API Description
-## GET `/API/Reserve/CheckSpaceAvailability/{Space}`
+## GET `/api/reserve/checkSpaceAvailability/{space}`
 確認場地是否可預約  
 Check whether the specific space is available  
 ### Parameters
@@ -28,7 +28,7 @@ Check whether the specific space is available
 application/json  
 - Availability: boolean, true/false
 
-## GET `/API/Reserve/CheckItemAvailableQuantity/{Item}`
+## GET `/api/reserve/checkItemAvailableQuantity/{item}`
 Check how many items are available  
 ### Parameters
 - Item: required, string, 欲查詢物品.
@@ -43,7 +43,7 @@ application/json
 - TotalQuantity: integer, 該物品總數量
 - AvailableQuantity: integer, 該物品可用數量
 
-## POST `/API/Reserve/NewReservation`
+## POST `/api/reserve/newReservation`
 Submit a reservation form response
 ### Parameters
 - SubmitTime: string, 表單送出時間
