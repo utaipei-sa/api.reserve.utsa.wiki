@@ -118,7 +118,7 @@ Delete https://utsa.utaipei.edu.tw/api/v1/reserve/reservation/{id}
 Text Text Text
 
 ```
-GET https://utsa.utaipei.edu.tw/api/v1/reserve/spaceAvailability
+GET https://utsa.utaipei.edu.tw/api/v1/reserve/spaceAvailability/{space_id}
 ```
 
 ......
@@ -127,7 +127,7 @@ GET https://utsa.utaipei.edu.tw/api/v1/reserve/spaceAvailability
 Text Text Text
 
 ```
-GET https://utsa.utaipei.edu.tw/api/v1/reserve/spaceAvailabilities
+GET https://utsa.utaipei.edu.tw/api/v1/reserve/spaceAvailabilities/{space_id}
 ```
 
 ......
@@ -136,7 +136,7 @@ GET https://utsa.utaipei.edu.tw/api/v1/reserve/spaceAvailabilities
 Text Text Text
 
 ```
-GET https://utsa.utaipei.edu.tw/api/v1/reserve/itemAvailability
+GET https://utsa.utaipei.edu.tw/api/v1/reserve/itemAvailability/{item_id}
 ```
 
 ......
@@ -145,7 +145,7 @@ GET https://utsa.utaipei.edu.tw/api/v1/reserve/itemAvailability
 Text Text Text
 
 ```
-GET https://utsa.utaipei.edu.tw/api/v1/reserve/itemsAvailabilities
+GET https://utsa.utaipei.edu.tw/api/v1/reserve/itemsAvailabilities/{item_id}
 ```
 
 ......
