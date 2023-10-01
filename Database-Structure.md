@@ -6,14 +6,18 @@ Collections (Tables):
     - _id
     - name
     - email
-    - passkeys
+    - passkeys []
+        - name
+        - public_key
 - `reservations`
     - _id
     - organization
     - contact
     - email
-    - space
-    - item
+    - space []
+        - _id
+    - item []
+        - _id
     - note
 - `spaces`
     - _id
