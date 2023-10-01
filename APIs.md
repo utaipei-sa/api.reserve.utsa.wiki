@@ -32,20 +32,22 @@ HTTP/x.x 200 OK
 Content-Type: application/json; charset=utf-8
 
 {
-  "data": [{
-    "id": 5303d74c64f66366f00cb9b2a94f3251bf5",
-    "name": {
-      "zh-tw": "學生活動中心",
-      "en": "Student Activity Center"
+  "data": [
+    {
+      "id": 5303d74c64f66366f00cb9b2a94f3251bf5",
+      "name": {
+        "zh-tw": "學生活動中心",
+        "en": "Student Activity Center"
+      }
+    }, 
+    {
+      "id": 5303d74c64f66366f00cb9b2a94f3251ac8",
+      "name": {
+        "zh-tw": "勤樸樓B1小舞台",
+        "en": "Cin-Pu Building B1 Stage"
+      }
     }
-  }, 
-  {
-    "id": 5303d74c64f66366f00cb9b2a94f3251ac8",
-    "name": {
-      "zh-tw": "勤樸樓B1小舞台",
-      "en": "Cin-Pu Building B1 Stage"
-    }
-  }]
+  ]
 }
 ```
 
