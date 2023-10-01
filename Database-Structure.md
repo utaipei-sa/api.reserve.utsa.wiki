@@ -11,7 +11,7 @@ Collections (Tables):
         - public_key
 - `reservations`
     - _id
-    - organization
+    - organization: 個人 individual
     - contact
     - email
     - space []
