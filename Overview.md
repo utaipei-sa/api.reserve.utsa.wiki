@@ -12,8 +12,8 @@ Here are some resources to learn about building the app:
 
 - Passkey: [FIDO Alliance UX Guidelines for Passkey Creation and Sign-ins](https://fidoalliance.org/ux-guidelines-for-passkey-creation-and-sign-ins/)
 - Express.js: [Getting started](https://expressjs.com/en/starter/installing.html)
-- Vue.js :[简介 | Vue.js](https://cn.vuejs.org/guide/introduction.html)
-- Vuetify.js :[Get started with Vuetify 3 — Vuetify](https://vuetifyjs.com/en/getting-started/installation)
+- Vue.js: [简介 | Vue.js](https://cn.vuejs.org/guide/introduction.html)
+- Vuetify.js: [Get started with Vuetify 3 — Vuetify](https://vuetifyjs.com/en/getting-started/installation)
 - Git: [How to write git commit messages](https://wadehuanglearning.blogspot.com/2019/05/commit-commit-commit-why-what-commit.html)
 - MongoDB: [Quick Start — Node.js](https://www.mongodb.com/docs/drivers/node/current/quick-start/)
 - Docker: [Get started](https://docs.docker.com/get-started/)
