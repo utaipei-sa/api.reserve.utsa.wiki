@@ -69,96 +69,68 @@ Possible errors:
 | 401 Unauthorized     | The `accessToken` is invalid, lacks the `listPublications` scope or has been revoked. |
 | 403 Forbidden        | The request attempts to list publications for another user.                           |
 
+#### Getting the item list
+Returns the list of the items.
 
----
-## Call the API
-Base URL: `<Domain name>/api/<API version>/<Resource type>`  
-For example: `utsa.utaipei.edu.tw/api/v1/CheckSpaceAvailability`
-
-# Reservation
-## Summary
-### Get Space Availability
-[GET] `/SpaceAvailability`  
-_Mixes in conditionSearchParams._  
-Retrieves a set of records by using filters.  
-#### Request
-_(examples here)_  
-#### Query parameters
-`space` | string  
-Specifies the ID(name) of the space with the condition.  
-#### Responses
-##### 200
-Request is successful.  
-_(Example here)_  
-###### Body
-Media type: application/json   
----  
-`startTime` | string  
-_texttexttext_  
-`availability` |   
-
+```
+GET https://utsa.utaipei.edu.tw/api/v1/items
+```
 
 ......
----
 
-# Route Structure
+#### Title Title Title
+Text Text Text
+
 ```
-/api
-├── /......
-├── /reserve
-│   ├── [GET] /checkSpaceAvailability/{space}
-│   ├── [GET] /checkItemAvailableQuantity/{item}
-│   ├── [POST]/newReservation
-│   ├── /
-└── /......
+POST https://utsa.utaipei.edu.tw/api/v1/reserve
 ```
 
-# API Description
-## GET `/api/reserve/checkSpaceAvailability/{space}`
-確認場地是否可預約  
-Check whether the specific space is available  
-### Parameters
-- Space: required, string, 欲查詢場地.
-  - StudentActivityCenter: 學生活動中心
-  - CinPuBuildingB1Stage: 勤樸樓B1小舞台
-- TimeSlots： required, Array, 查詢時段
-  - StartDateTime: string, 時段開始日期時間  
-    ISO 8601 format: `YYYY-MM-DDThh:mm:ss+hh:mm`. For example: `2023-10-02T08:00:00+08:00`
-  - Duration: string, 時段持續時間  
-    `hh:mm`. For example: `04:00`
-### Response
-application/json  
-- Availability: boolean, true/false
+......
 
-## GET `/api/reserve/checkItemAvailableQuantity/{item}`
-Check how many items are available  
-### Parameters
-- Item: required, string, 欲查詢物品.
-- StartDateTime: string, 時段開始日期時間  
-  ISO 8601 format: `YYYY-MM-DDThh:mm:ss+hh:mm`. For example: `2023-10-02T08:00:00+08:00`
-- Duration: string, 時段持續時間  
-  `hh:mm`. For example: `04:00`
-- Quantity: integer, 數量
-### Response
-application/json
-- Availability: boolean, true/false
-- TotalQuantity: integer, 該物品總數量
-- AvailableQuantity: integer, 該物品可用數量
+#### Title Title Title
+Text Text Text
 
-## POST `/api/reserve/newReservation`
-Submit a reservation form response
-### Parameters
-- SubmitTime: string, 表單送出時間
-- Organization: required, string, 借用單位
-  - Individual: 個人
-- Contact: required, string, 聯絡人姓名
-- DepartmentAndGrade: string, 聯絡人系級
-- Email: required, string, 電子信箱
-- SpaceReservation: required, Array
-- ItemBorrowing: required, Array
-- Note: string, 備註
-### Response
+```
+GET https://utsa.utaipei.edu.tw/api/v1/reservation
+```
 
+......
+
+#### Title Title Title
+Text Text Text
+
+```
+GET https://utsa.utaipei.edu.tw/api/v1/spaceAvailability
+```
+
+......
+
+#### Title Title Title
+Text Text Text
+
+```
+GET https://utsa.utaipei.edu.tw/api/v1/spaceAvailabilities
+```
+
+......
+
+#### Title Title Title
+Text Text Text
+
+```
+GET https://utsa.utaipei.edu.tw/api/v1/itemAvailability
+```
+
+......
+
+#### Title Title Title
+Text Text Text
+
+```
+GET https://utsa.utaipei.edu.tw/api/v1/itemsAvailabilities
+```
+
+......
 
 ---
 ← [Routes](https://github.com/utaipei-sa/reserve.utsa/wiki/Routes)  
