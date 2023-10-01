@@ -6,6 +6,7 @@
 /signout     => 登出 sign out
 /dashboard   => 工作人員儀表板 staff only
 /reserve
+├── /
 ├── /form     => 預約 reserve spaces and items
 ├── /manage/<id> => 編輯或取消預約 edit or cancel the reserve
 ├── /timetable   => 場地及物品清單及連結 spaces and items list
