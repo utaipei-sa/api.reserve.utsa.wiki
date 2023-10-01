@@ -78,7 +78,7 @@ GET https://utsa.utaipei.edu.tw/api/v1/reserve/items
 Text Text Text
 
 ```
-POST https://utsa.utaipei.edu.tw/api/v1/reserve/nreservation
+POST https://utsa.utaipei.edu.tw/api/v1/reserve/reservation
 ```
 
 ......
