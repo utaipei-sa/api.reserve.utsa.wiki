@@ -15,7 +15,7 @@ How to write the API documentation:
 Returns the list of the spaces.
 
 ```
-GET https://utsa.utaipei.edu.tw/api/v1/spaces
+GET https://utsa.utaipei.edu.tw/api/v1/reserve/spaces
 ```
 
 Example request:
@@ -73,7 +73,7 @@ Possible errors:
 Returns the list of the items.
 
 ```
-GET https://utsa.utaipei.edu.tw/api/v1/items
+GET https://utsa.utaipei.edu.tw/api/v1/reserve/items
 ```
 
 ......
@@ -82,7 +82,7 @@ GET https://utsa.utaipei.edu.tw/api/v1/items
 Text Text Text
 
 ```
-POST https://utsa.utaipei.edu.tw/api/v1/reserve
+POST https://utsa.utaipei.edu.tw/api/v1/reserve/reserve
 ```
 
 ......
@@ -91,7 +91,7 @@ POST https://utsa.utaipei.edu.tw/api/v1/reserve
 Text Text Text
 
 ```
-GET https://utsa.utaipei.edu.tw/api/v1/reservation
+GET https://utsa.utaipei.edu.tw/api/v1/reserve/manage
 ```
 
 ......
@@ -100,7 +100,7 @@ GET https://utsa.utaipei.edu.tw/api/v1/reservation
 Text Text Text
 
 ```
-GET https://utsa.utaipei.edu.tw/api/v1/spaceAvailability
+GET https://utsa.utaipei.edu.tw/api/v1/reserve/spaceAvailability
 ```
 
 ......
@@ -109,7 +109,7 @@ GET https://utsa.utaipei.edu.tw/api/v1/spaceAvailability
 Text Text Text
 
 ```
-GET https://utsa.utaipei.edu.tw/api/v1/spaceAvailabilities
+GET https://utsa.utaipei.edu.tw/api/v1/reserve/spaceAvailabilities
 ```
 
 ......
@@ -118,7 +118,7 @@ GET https://utsa.utaipei.edu.tw/api/v1/spaceAvailabilities
 Text Text Text
 
 ```
-GET https://utsa.utaipei.edu.tw/api/v1/itemAvailability
+GET https://utsa.utaipei.edu.tw/api/v1/reserve/itemAvailability
 ```
 
 ......
@@ -127,7 +127,7 @@ GET https://utsa.utaipei.edu.tw/api/v1/itemAvailability
 Text Text Text
 
 ```
-GET https://utsa.utaipei.edu.tw/api/v1/itemsAvailabilities
+GET https://utsa.utaipei.edu.tw/api/v1/reserve/itemsAvailabilities
 ```
 
 ......
