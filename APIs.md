@@ -82,7 +82,7 @@ GET https://utsa.utaipei.edu.tw/api/v1/reserve/items
 Text Text Text
 
 ```
-POST https://utsa.utaipei.edu.tw/api/v1/reserve/reserve
+POST https://utsa.utaipei.edu.tw/api/v1/reserve/nreservation
 ```
 
 ......
@@ -91,7 +91,25 @@ POST https://utsa.utaipei.edu.tw/api/v1/reserve/reserve
 Text Text Text
 
 ```
-GET https://utsa.utaipei.edu.tw/api/v1/reserve/manage
+GET https://utsa.utaipei.edu.tw/api/v1/reserve/reservation/{id}
+```
+
+......
+
+#### Title Title Title
+Text Text Text
+
+```
+Put https://utsa.utaipei.edu.tw/api/v1/reserve/reservation/{id}
+```
+
+......
+
+#### Title Title Title
+Text Text Text
+
+```
+Delete https://utsa.utaipei.edu.tw/api/v1/reserve/reservation/{id}
 ```
 
 ......
