@@ -34,7 +34,7 @@ The response is an array of Space objects within a data envelope.
 Example response:
 
 ```
-HTTP/x.x 200 OK
+HTTP/1.1 200 OK
 Content-Type: application/json; charset=utf-8
 
 {
@@ -92,7 +92,7 @@ The response is an array of Item objects within a data envelope.
 Example response:
 
 ```
-HTTP/x.x 200 OK
+HTTP/1.1 200 OK
 Content-Type: application/json; charset=utf-8
 
 {
@@ -176,7 +176,7 @@ With the following parameters:
 Example response:
 
 ```
-HTTP/x.x 200 OK
+HTTP/1.1 200 OK
 Content-Type: application/json; charset=utf-8
 
 {......}
@@ -247,7 +247,7 @@ The response is a SpaceAvailability object within a data envelope.
 Example response:
 
 ```
-HTTP/x.x 200 OK
+HTTP/1.1 200 OK
 Content-Type: application/json; charset=utf-8
 
 {
@@ -295,7 +295,7 @@ The response is an array of SpaceAvailability objects within a data envelope.
 Example response:
 
 ```
-HTTP/x.x 200 OK
+HTTP/1.1 200 OK
 Content-Type: application/json; charset=utf-8
 
 {
@@ -350,7 +350,7 @@ The response is an ItemAvailability object within a data envelope.
 Example response:
 
 ```
-HTTP/x.x 200 OK
+HTTP/1.1 200 OK
 Content-Type: application/json; charset=utf-8
 
 {
@@ -398,7 +398,7 @@ The response is an array of ItemAvailability objects within a data envelope.
 Example response:
 
 ```
-HTTP/x.x 200 OK
+HTTP/1.1 200 OK
 Content-Type: application/json; charset=utf-8
 
 {
