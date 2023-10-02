@@ -74,8 +74,8 @@ GET https://utsa.utaipei.edu.tw/api/v1/reserve/items
 
 ......
 
-#### Title Title Title
-Text Text Text
+#### Creating a reservation
+Create a space or item reservation.
 
 ```
 POST https://utsa.utaipei.edu.tw/api/v1/reserve/reservation
@@ -83,8 +83,8 @@ POST https://utsa.utaipei.edu.tw/api/v1/reserve/reservation
 
 ......
 
-#### Title Title Title
-Text Text Text
+#### Getting a reservation
+Get a specific reservation by ID.
 
 ```
 GET https://utsa.utaipei.edu.tw/api/v1/reserve/reservation/{id}
@@ -92,8 +92,8 @@ GET https://utsa.utaipei.edu.tw/api/v1/reserve/reservation/{id}
 
 ......
 
-#### Title Title Title
-Text Text Text
+#### Updating a reservation
+Update a specific reservation by ID.
 
 ```
 Put https://utsa.utaipei.edu.tw/api/v1/reserve/reservation/{id}
@@ -101,8 +101,8 @@ Put https://utsa.utaipei.edu.tw/api/v1/reserve/reservation/{id}
 
 ......
 
-#### Title Title Title
-Text Text Text
+#### Deleting a reservation.
+Delete a specific reservation by ID.
 
 ```
 Delete https://utsa.utaipei.edu.tw/api/v1/reserve/reservation/{id}
@@ -110,8 +110,8 @@ Delete https://utsa.utaipei.edu.tw/api/v1/reserve/reservation/{id}
 
 ......
 
-#### Title Title Title
-Text Text Text
+#### Getting space availability in a single time slot
+Get the data of whether a space is available in a specific time slot.
 
 ```
 GET https://utsa.utaipei.edu.tw/api/v1/reserve/spaceAvailability/{space_id}
@@ -119,8 +119,8 @@ GET https://utsa.utaipei.edu.tw/api/v1/reserve/spaceAvailability/{space_id}
 
 ......
 
-#### Title Title Title
-Text Text Text
+#### Getting space availability in multiple time slots
+Get the data of whether a space is available in multiple time slots.
 
 ```
 GET https://utsa.utaipei.edu.tw/api/v1/reserve/spaceAvailabilities/{space_id}
@@ -128,8 +128,8 @@ GET https://utsa.utaipei.edu.tw/api/v1/reserve/spaceAvailabilities/{space_id}
 
 ......
 
-#### Title Title Title
-Text Text Text
+#### Getting item availability in a single time slot
+Get the data of how many items are available in a specific time slot.
 
 ```
 GET https://utsa.utaipei.edu.tw/api/v1/reserve/itemAvailability/{item_id}
@@ -137,8 +137,8 @@ GET https://utsa.utaipei.edu.tw/api/v1/reserve/itemAvailability/{item_id}
 
 ......
 
-#### Title Title Title
-Text Text Text
+#### Getting item availability in multiple time slots
+Get the data of how many items are available in multiple time slots.
 
 ```
 GET https://utsa.utaipei.edu.tw/api/v1/reserve/itemsAvailabilities/{item_id}
