@@ -199,6 +199,17 @@ Get a specific reservation by ID.
 GET https://utsa.utaipei.edu.tw/api/v1/reserve/reservation/{id}
 ```
 
+Example request:
+
+```
+GET /api/v1/reserve/reservation/{id} HTTP/x.x
+Host: utsa.utaipei.edu.tw
+Authorization: x
+Content-Type: application/json
+Accept: application/json
+Accept-Charset: utf-8
+```
+
 ......
 
 #### Updating a reservation
