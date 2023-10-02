@@ -126,7 +126,20 @@ With the following parameters:
 | `item_reservations` | Array | required  | 物品預約資料                                     |
 | `note`          | string   |            | 備註                                            |
 
-......
+Example response:
+
+```
+HTTP/x.x 200 OK
+Content-Type: application/json; charset=utf-8
+
+{......}
+```
+
+Possible errors:
+
+| Error code           | Description                                                                           |
+| ---------------------|---------------------------------------------------------------------------------------|
+| 400 Bad Request      | The reservation time slot is unavailable.                                             |
 
 #### Getting a reservation
 Get a specific reservation by ID.
