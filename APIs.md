@@ -22,9 +22,8 @@ GET https://utsa.utaipei.edu.tw/api/v1/reserve/spaces
 Example request:
 
 ```
-GET /api/v1/reserve/spaces HTTP/x.x
+GET /api/v1/reserve/spaces HTTP/1.1
 Host: utsa.utaipei.edu.tw
-Authorization: x
 Content-Type: application/json
 Accept: application/json
 Accept-Charset: utf-8
@@ -81,9 +80,8 @@ GET https://utsa.utaipei.edu.tw/api/v1/reserve/items
 Example request:
 
 ```
-GET /api/v1/reserve/items HTTP/x.x
+GET /api/v1/reserve/items HTTP/1.1
 Host: utsa.utaipei.edu.tw
-Authorization: x
 Content-Type: application/json
 Accept: application/json
 Accept-Charset: utf-8
@@ -140,9 +138,8 @@ POST https://utsa.utaipei.edu.tw/api/v1/reserve/reservation
 Example request:
 
 ```
-POST /api/v1/reserve/reservation HTTP/x.x
+POST /api/v1/reserve/reservation HTTP/1.1
 Host: utsa.utaipei.edu.tw
-Authorization: x
 Content-Type: application/json
 Accept: application/json
 Accept-Charset: utf-8
@@ -201,9 +198,8 @@ GET https://utsa.utaipei.edu.tw/api/v1/reserve/reservation/{id}
 Example request:
 
 ```
-GET /api/v1/reserve/reservation/{id} HTTP/x.x
+GET /api/v1/reserve/reservation/{id} HTTP/1.1
 Host: utsa.utaipei.edu.tw
-Authorization: x
 Content-Type: application/json
 Accept: application/json
 Accept-Charset: utf-8
@@ -239,9 +235,8 @@ GET https://utsa.utaipei.edu.tw/api/v1/reserve/spaceAvailability/{space_id}
 Example request:
 
 ```
-GET /api/v1/reserve/spaceAvailability/{space_id} HTTP/x.x
+GET /api/v1/reserve/spaceAvailability/{space_id} HTTP/1.1
 Host: utsa.utaipei.edu.tw
-Authorization: x
 Content-Type: application/json
 Accept: application/json
 Accept-Charset: utf-8
@@ -288,9 +283,8 @@ GET https://utsa.utaipei.edu.tw/api/v1/reserve/spaceAvailabilities/{space_id}
 Example request:
 
 ```
-GET /api/v1/reserve/spaceAvailabilities/{space_id} HTTP/x.x
+GET /api/v1/reserve/spaceAvailabilities/{space_id} HTTP/1.1
 Host: utsa.utaipei.edu.tw
-Authorization: x
 Content-Type: application/json
 Accept: application/json
 Accept-Charset: utf-8
@@ -344,9 +338,8 @@ GET https://utsa.utaipei.edu.tw/api/v1/reserve/itemAvailability/{item_id}
 Example request:
 
 ```
-GET /api/v1/reserve/itemAvailability/{item_id} HTTP/x.x
+GET /api/v1/reserve/itemAvailability/{item_id} HTTP/1.1
 Host: utsa.utaipei.edu.tw
-Authorization: x
 Content-Type: application/json
 Accept: application/json
 Accept-Charset: utf-8
@@ -393,9 +386,8 @@ GET https://utsa.utaipei.edu.tw/api/v1/reserve/itemsAvailabilities/{item_id}
 Example request:
 
 ```
-GET /api/v1/reserve/itemAvailabilities/{item_id} HTTP/x.x
+GET /api/v1/reserve/itemAvailabilities/{item_id} HTTP/1.1
 Host: utsa.utaipei.edu.tw
-Authorization: x
 Content-Type: application/json
 Accept: application/json
 Accept-Charset: utf-8
