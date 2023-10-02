@@ -78,7 +78,6 @@ Returns the list of the items.
 GET https://utsa.utaipei.edu.tw/api/v1/reserve/items
 ```
 
-
 Example request:
 
 ```
@@ -118,7 +117,7 @@ Content-Type: application/json; charset=utf-8
 }
 ```
 
-Where a Item object is:
+Where an Item object is:
 
 | Field       | Type   | Description                                     |
 | ------------|--------|-------------------------------------------------|
@@ -237,7 +236,47 @@ Get the data of whether a space is available in a specific time slot.
 GET https://utsa.utaipei.edu.tw/api/v1/reserve/spaceAvailability/{space_id}
 ```
 
-......
+Example request:
+
+```
+GET /api/v1/reserve/spaceAvailability/{space_id} HTTP/x.x
+Host: utsa.utaipei.edu.tw
+Authorization: x
+Content-Type: application/json
+Accept: application/json
+Accept-Charset: utf-8
+```
+
+The response is a SpaceAvailability object within a data envelope.
+
+Example response:
+
+```
+HTTP/x.x 200 OK
+Content-Type: application/json; charset=utf-8
+
+{
+  "data": {
+    "start_time": "2023-10-09T08:00",
+    "duration": "04:00", 
+    "availability": 1
+  }
+}
+```
+
+Where a SpaceAvailability object is:
+
+| Field       | Type   | Description                                     |
+| ------------|--------|-------------------------------------------------|
+| start_time  | string | An ISO-format date&time string.                 |
+| duration    | string | An ISO-format time string.                      |
+| availability| integer| 1:available. 0:unavailable. 2:cooling down.     |
+
+Possible errors:
+
+| Error code           | Description                                                                           |
+| ---------------------|---------------------------------------------------------------------------------------|
+| 400 Bad Request      | The request is bad.                                                                   |
 
 #### Getting space availabilities
 Get the data of whether a space is available in multiple time slots.
@@ -246,7 +285,54 @@ Get the data of whether a space is available in multiple time slots.
 GET https://utsa.utaipei.edu.tw/api/v1/reserve/spaceAvailabilities/{space_id}
 ```
 
-......
+Example request:
+
+```
+GET /api/v1/reserve/spaceAvailabilities/{space_id} HTTP/x.x
+Host: utsa.utaipei.edu.tw
+Authorization: x
+Content-Type: application/json
+Accept: application/json
+Accept-Charset: utf-8
+```
+
+The response is an array of SpaceAvailability objects within a data envelope.
+
+Example response:
+
+```
+HTTP/x.x 200 OK
+Content-Type: application/json; charset=utf-8
+
+{
+  "data": [
+    {
+      "start_time": "2023-10-09T08:00",
+      "duration": "04:00", 
+      "availability": 1
+    },
+    {
+      "start_time": "2023-10-09T13:00",
+      "duration": "04:00", 
+      "availability": 1
+    }
+  ]
+}
+```
+
+Where a SpaceAvailability object is:
+
+| Field       | Type   | Description                                     |
+| ------------|--------|-------------------------------------------------|
+| start_time  | string | An ISO-format date&time string.                 |
+| duration    | string | An ISO-format time string.                      |
+| availability| integer| 1:available. 0:unavailable. 2:cooling down.     |
+
+Possible errors:
+
+| Error code           | Description                                                                           |
+| ---------------------|---------------------------------------------------------------------------------------|
+| 400 Bad Request      | The request is bad.                                                                   |
 
 #### Getting item availability
 Get the data of how many items are available in a specific time slot.
@@ -255,7 +341,47 @@ Get the data of how many items are available in a specific time slot.
 GET https://utsa.utaipei.edu.tw/api/v1/reserve/itemAvailability/{item_id}
 ```
 
-......
+Example request:
+
+```
+GET /api/v1/reserve/itemAvailability/{item_id} HTTP/x.x
+Host: utsa.utaipei.edu.tw
+Authorization: x
+Content-Type: application/json
+Accept: application/json
+Accept-Charset: utf-8
+```
+
+The response is an ItemAvailability object within a data envelope.
+
+Example response:
+
+```
+HTTP/x.x 200 OK
+Content-Type: application/json; charset=utf-8
+
+{
+  "data": {
+    "start_time": "2023-10-09T08:00",
+    "duration": "04:00", 
+    "available_quantity": 15
+  }
+}
+```
+
+Where a SpaceAvailability object is:
+
+| Field       | Type   | Description                                     |
+| ------------|--------|-------------------------------------------------|
+| start_date  | string | 借用日期（YYYY-MM-DD）                           |
+| end_date    | string | 歸還日期（YYYY-MM-DD）                           |
+| available_quantity| integer| The quantity of available items.          |
+
+Possible errors:
+
+| Error code           | Description                                                                           |
+| ---------------------|---------------------------------------------------------------------------------------|
+| 400 Bad Request      | The request is bad.                                                                   |
 
 #### Getting item availabilities
 Get the data of how many items are available in multiple time slots.
@@ -264,7 +390,54 @@ Get the data of how many items are available in multiple time slots.
 GET https://utsa.utaipei.edu.tw/api/v1/reserve/itemsAvailabilities/{item_id}
 ```
 
-......
+Example request:
+
+```
+GET /api/v1/reserve/itemAvailabilities/{item_id} HTTP/x.x
+Host: utsa.utaipei.edu.tw
+Authorization: x
+Content-Type: application/json
+Accept: application/json
+Accept-Charset: utf-8
+```
+
+The response is an array of ItemAvailability objects within a data envelope.
+
+Example response:
+
+```
+HTTP/x.x 200 OK
+Content-Type: application/json; charset=utf-8
+
+{
+  "data": [
+    {
+      "start_date": "2023-10-11",
+      "end_date": "2023-10-13",
+      "available_quantity": 15
+    },
+    {
+      "start_date": "2023-10-18",
+      "end_date": "2023-10-10",
+      "available_quantity": 20
+    }
+  ]
+}
+```
+
+Where a SpaceAvailability object is:
+
+| Field       | Type   | Description                                     |
+| ------------|--------|-------------------------------------------------|
+| start_date  | string | 借用日期（YYYY-MM-DD）                           |
+| end_date    | string | 歸還日期（YYYY-MM-DD）                           |
+| available_quantity| integer| The quantity of available items.          |
+
+Possible errors:
+
+| Error code           | Description                                                                           |
+| ---------------------|---------------------------------------------------------------------------------------|
+| 400 Bad Request      | The request is bad.                                                                   |
 
 ---
 
