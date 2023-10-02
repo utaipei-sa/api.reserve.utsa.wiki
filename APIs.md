@@ -110,7 +110,7 @@ Delete https://utsa.utaipei.edu.tw/api/v1/reserve/reservation/{id}
 
 ......
 
-#### Getting space availability in a single time slot
+#### Getting space availability
 Get the data of whether a space is available in a specific time slot.
 
 ```
@@ -119,7 +119,7 @@ GET https://utsa.utaipei.edu.tw/api/v1/reserve/spaceAvailability/{space_id}
 
 ......
 
-#### Getting space availability in multiple time slots
+#### Getting space availabilities
 Get the data of whether a space is available in multiple time slots.
 
 ```
@@ -128,7 +128,7 @@ GET https://utsa.utaipei.edu.tw/api/v1/reserve/spaceAvailabilities/{space_id}
 
 ......
 
-#### Getting item availability in a single time slot
+#### Getting item availability
 Get the data of how many items are available in a specific time slot.
 
 ```
@@ -137,7 +137,7 @@ GET https://utsa.utaipei.edu.tw/api/v1/reserve/itemAvailability/{item_id}
 
 ......
 
-#### Getting item availability in multiple time slots
+#### Getting item availabilities
 Get the data of how many items are available in multiple time slots.
 
 ```
