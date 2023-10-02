@@ -62,15 +62,14 @@ Where a Space object is:
 
 | Field       | Type   | Description                                     |
 | ------------|--------|-------------------------------------------------|
-| id          | string | A unique identifier for the publication.        |
+| id          | string | A unique identifier for the space.              |
 | name        | string | The space’s names.                              |
 
 Possible errors:
 
 | Error code           | Description                                                                           |
 | ---------------------|---------------------------------------------------------------------------------------|
-| 401 Unauthorized     | The `accessToken` is invalid, lacks the `listPublications` scope or has been revoked. |
-| 403 Forbidden        | The request attempts to list publications for another user.                           |
+| 500 Internal Server Error | The server is down.                                                                   |
 
 #### Getting the item list
 Returns the list of the items.
@@ -99,21 +98,33 @@ Accept: application/json
 Accept-Charset: utf-8
 
 {
-  "submitTime": "2023-10-02T12:51:32",
+  "submit_time": "2023-10-02T12:51:32",
   "organization": "individual", 
   "contact": "王曉鳴",
   "email": "utsa@go.utaipei.edu.tw",
-  "spaceReservations": [
+  "space_reservations": [
     {
-      "spaceId": "5303d74c64f66366f00cb9b2a94f3251bf5",
-      "startTime": 2023-10-09T08:00,
+      "space_id": "5303d74c64f66366f00cb9b2a94f3251bf5",
+      "start_time": 2023-10-09T08:00,
       "duration": 04:00
     }
   ],
-  "itemReservations": [],
+  "item_reservations": [],
   "note": ""
 }
 ```
+
+With the following parameters:
+
+| Parameter       | Type     | Required?  | Description                                     |
+| -------------   |----------|------------|-------------------------------------------------|
+| `submit_time`   | string   | required   | 表單提交時間                                     |
+| `organization`  | string   | required   | 借用單位（社團／系所／行政單位等）                 |
+| `contact`       | string   | required   | 聯絡人                                          |
+| `email`         | string   | required   | 電子信箱                                         |
+| `space_reservations` | Array | required | 場地預約資料                                     |
+| `item_reservations` | Array | required  | 物品預約資料                                     |
+| `note`          | string   |            | 備註                                            |
 
 ......
 
