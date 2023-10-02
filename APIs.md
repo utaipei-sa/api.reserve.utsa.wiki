@@ -48,7 +48,7 @@ Content-Type: application/json; charset=utf-8
       }
     }, 
     {
-      "id": "5303d74c64f66366f00cb9b2a94f3251ac8",
+      "id": "9821b87e24b83626f00cb9b2a94d8264c97",
       "name": {
         "zh-tw": "勤樸樓B1小舞台",
         "en": "Cin-Pu Building B1 Stage"
@@ -69,7 +69,7 @@ Possible errors:
 
 | Error code           | Description                                                                           |
 | ---------------------|---------------------------------------------------------------------------------------|
-| 500 Internal Server Error | The server is down.                                                                   |
+| 400 Bad Request      | The request is bad.                                                                   |
 
 #### Getting the item list
 Returns the list of the items.
@@ -78,7 +78,58 @@ Returns the list of the items.
 GET https://utsa.utaipei.edu.tw/api/v1/reserve/items
 ```
 
-......
+
+Example request:
+
+```
+GET /api/v1/reserve/items HTTP/x.x
+Host: utsa.utaipei.edu.tw
+Authorization: x
+Content-Type: application/json
+Accept: application/json
+Accept-Charset: utf-8
+```
+
+The response is an array of Item objects within a data envelope.
+
+Example response:
+
+```
+HTTP/x.x 200 OK
+Content-Type: application/json; charset=utf-8
+
+{
+  "data": [
+    {
+      "id": "2936d09a85f66366f00cb9b2a94f8375ce2",
+      "name": {
+        "zh-tw": "塑膠椅",
+        "en": "Plastic Chairs"
+      }
+    }, 
+    {
+      "id": "8274e98c24f66366f00cb9b2a94f0836a83",
+      "name": {
+        "zh-tw": "長桌",
+        "en": "Tables"
+      }
+    }
+  ]
+}
+```
+
+Where a Item object is:
+
+| Field       | Type   | Description                                     |
+| ------------|--------|-------------------------------------------------|
+| id          | string | A unique identifier for the item.               |
+| name        | string | The item’s names.                               |
+
+Possible errors:
+
+| Error code           | Description                                                                           |
+| ---------------------|---------------------------------------------------------------------------------------|
+| 400 Bad Request      | The request is bad.                                                                   |
 
 #### Creating a reservation
 Create a space or item reservation.
