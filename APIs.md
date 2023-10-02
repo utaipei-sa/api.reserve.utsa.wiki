@@ -15,7 +15,7 @@ GET https://utsa.utaipei.edu.tw/api/v1/reserve/spaces
 Example request:
 
 ```
-GET /v1/space HTTP/x.x
+GET /api/v1/reserve/spaces HTTP/x.x
 Host: utsa.utaipei.edu.tw
 Authorization: x
 Content-Type: application/json
@@ -34,14 +34,14 @@ Content-Type: application/json; charset=utf-8
 {
   "data": [
     {
-      "id": 5303d74c64f66366f00cb9b2a94f3251bf5",
+      "id": "5303d74c64f66366f00cb9b2a94f3251bf5",
       "name": {
         "zh-tw": "學生活動中心",
         "en": "Student Activity Center"
       }
     }, 
     {
-      "id": 5303d74c64f66366f00cb9b2a94f3251ac8",
+      "id": "5303d74c64f66366f00cb9b2a94f3251ac8",
       "name": {
         "zh-tw": "勤樸樓B1小舞台",
         "en": "Cin-Pu Building B1 Stage"
@@ -79,6 +79,33 @@ Create a space or item reservation.
 
 ```
 POST https://utsa.utaipei.edu.tw/api/v1/reserve/reservation
+```
+
+Example request:
+
+```
+POST /api/v1/reserve/reservation HTTP/x.x
+Host: utsa.utaipei.edu.tw
+Authorization: x
+Content-Type: application/json
+Accept: application/json
+Accept-Charset: utf-8
+
+{
+  "submitTime": "2023-10-02T12:51:32",
+  "organization": "individual", 
+  "contact": "王曉鳴",
+  "email": "utsa@go.utaipei.edu.tw",
+  "spaceReservations": [
+    {
+      "spaceId": "5303d74c64f66366f00cb9b2a94f3251bf5",
+      "startTime": 2023-10-09T08:00,
+      "duration": 04:00
+    }
+  ],
+  "itemReservations": [],
+  "note": ""
+}
 ```
 
 ......
