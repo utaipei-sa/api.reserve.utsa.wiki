@@ -102,14 +102,16 @@ Content-Type: application/json; charset=utf-8
       "name": {
         "zh-tw": "塑膠椅",
         "en": "Plastic Chairs"
-      }
+      }, 
+      quantity: 30
     }, 
     {
       "id": "8274e98c24f66366f00cb9b2a94f0836a83",
       "name": {
         "zh-tw": "長桌",
         "en": "Tables"
-      }
+      }, 
+      quantity: 2
     }
   ]
 }
@@ -121,6 +123,7 @@ Where an Item object is:
 | ------------|--------|-------------------------------------------------|
 | id          | string | A unique identifier for the item.               |
 | name        | string | The item’s names.                               |
+| quantity    | integer| The item’s quantity.                               |
 
 Possible errors:
 
