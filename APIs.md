@@ -123,7 +123,7 @@ Where an Item object is:
 | ------------|--------|-------------------------------------------------|
 | id          | string | A unique identifier for the item.               |
 | name        | string | The item’s names.                               |
-| quantity    | integer| The item’s quantity.                               |
+| quantity    | integer| The item’s quantity.                            |
 
 Possible errors:
 
