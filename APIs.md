@@ -40,14 +40,14 @@ Content-Type: application/json; charset=utf-8
 {
   "data": [
     {
-      "id": "5303d74c64f66366f00cb9b2a94f3251bf5",
+      "id": "652038af1b2271aa002c0a0b",
       "name": {
         "zh-tw": "學生活動中心",
         "en": "Student Activity Center"
       }
     }, 
     {
-      "id": "9821b87e24b83626f00cb9b2a94d8264c97",
+      "id": "652038af1b2271aa002c0a0c",
       "name": {
         "zh-tw": "勤樸樓B1小舞台",
         "en": "Cin-Pu Building B1 Stage"
@@ -98,7 +98,7 @@ Content-Type: application/json; charset=utf-8
 {
   "data": [
     {
-      "id": "2936d09a85f66366f00cb9b2a94f8375ce2",
+      "id": "652038af1b2271aa002c0a09",
       "name": {
         "zh-tw": "塑膠椅",
         "en": "Plastic Chairs"
@@ -106,7 +106,7 @@ Content-Type: application/json; charset=utf-8
       quantity: 30
     }, 
     {
-      "id": "8274e98c24f66366f00cb9b2a94f0836a83",
+      "id": "652038af1b2271aa002c0a0a",
       "name": {
         "zh-tw": "長桌",
         "en": "Tables"
@@ -154,7 +154,7 @@ Accept-Charset: utf-8
   "email": "utsa@go.utaipei.edu.tw",
   "space_reservations": [
     {
-      "space_id": "5303d74c64f66366f00cb9b2a94f3251bf5",
+      "space_id": "652038af1b2271aa002c0a0b",
       "start_time": 2023-10-17T08:00:00+08:00,
       "duration": 04:00
     }
@@ -271,7 +271,7 @@ Content-Type: application/json; charset=utf-8
 
 {
   "data": {
-    "start_time": "2023-10-09T08:00",
+    "start_time": "2023-10-09T08:00:00+08:00",
     "duration": "04:00", 
     "availability": 1
   }
@@ -320,12 +320,12 @@ Content-Type: application/json; charset=utf-8
 {
   "data": [
     {
-      "start_time": "2023-10-09T08:00",
+      "start_time": "2023-10-09T08:00:00+08:00",
       "duration": "04:00", 
       "availability": 1
     },
     {
-      "start_time": "2023-10-09T13:00",
+      "start_time": "2023-10-09T13:00:00+08:00",
       "duration": "04:00", 
       "availability": 1
     }
@@ -374,8 +374,8 @@ Content-Type: application/json; charset=utf-8
 
 {
   "data": {
-    "start_time": "2023-10-09T08:00",
-    "duration": "04:00", 
+    "start_date": "2023-10-11",
+    "end_date": "2023-10-13", 
     "available_quantity": 15
   }
 }
@@ -429,7 +429,7 @@ Content-Type: application/json; charset=utf-8
     },
     {
       "start_date": "2023-10-18",
-      "end_date": "2023-10-10",
+      "end_date": "2023-10-25",
       "available_quantity": 20
     }
   ]
