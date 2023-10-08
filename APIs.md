@@ -148,14 +148,14 @@ Accept: application/json
 Accept-Charset: utf-8
 
 {
-  "submit_time": "2023-10-02T12:51:32",
+  "submit_time": "2023-10-08T20:19:53.567+08:00",
   "organization": "individual", 
   "contact": "王曉鳴",
   "email": "utsa@go.utaipei.edu.tw",
   "space_reservations": [
     {
       "space_id": "5303d74c64f66366f00cb9b2a94f3251bf5",
-      "start_time": 2023-10-09T08:00,
+      "start_time": 2023-10-17T08:00:00+08:00,
       "duration": 04:00
     }
   ],
@@ -168,13 +168,29 @@ With the following parameters:
 
 | Parameter       | Type     | Required?  | Description                                     |
 | -------------   |----------|------------|-------------------------------------------------|
-| `submit_time`   | string   | required   | 表單提交時間                                     |
+| `submit_time`   | string   | required   | 表單提交時間，規則範例`2023-10-08T20:19:53.567+08:00` |
 | `organization`  | string   | required   | 借用單位（社團／系所／行政單位等）                 |
 | `contact`       | string   | required   | 聯絡人                                          |
 | `email`         | string   | required   | 電子信箱                                         |
-| `space_reservations` | Array | required | 場地預約資料                                     |
-| `item_reservations` | Array | required  | 物品預約資料                                     |
+| `space_reservations` | Array | required | 場地預約資料，Space_Reservation物件清單           |
+| `item_reservations` | Array | required  | 物品預約資料，Item_Reservation物件清單            |
 | `note`          | string   |            | 備註                                            |
+
+Space_Reservation object: 
+
+| Parameter       | Type     | Required?  | Description                                     |
+| -------------   |----------|------------|-------------------------------------------------|
+| `space_id`      | string   | required   | 場地ID                                          |
+| `start_time`    | string   | required   | 開始借用時間，規則範例`2023-10-08T13:00:00+08:00` |
+| `duration`      | string   | required   | 借用時長（單位為小時），規則範例`04:00`            |
+
+Item_Reservation object: 
+
+| Parameter       | Type     | Required?  | Description                                     |
+| -------------   |----------|------------|-------------------------------------------------|
+| `item_id`       | string   | required   | 器材ID                                          |
+| `start_date`    | string   | required   | 開始借用日期，規則範例`2023-10-08`                |
+| `end_date`      | string   | required   | 結束借用時間，規則範例`2023-10-08`                |
 
 Example response:
 
