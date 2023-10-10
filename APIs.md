@@ -157,7 +157,7 @@ Accept-Charset: utf-8
     {
       "space_id": "652038af1b2271aa002c0a0b",
       "start_time": "2023-10-17T08:00:00+08:00",
-      "duration": 04:00
+      "duration": "04:00"
     }
   ],
   "item_reservations": [],
