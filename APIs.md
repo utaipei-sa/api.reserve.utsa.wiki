@@ -160,7 +160,14 @@ Accept-Charset: utf-8
       "duration": "04:00"
     }
   ],
-  "item_reservations": [],
+  "item_reservations": [
+    {
+      "item_id": "652038af1b2271aa002c0a09",
+      "start_date": "2023-10-11",
+      "end_date": "2023-10-18",
+      "quantity": 10
+    }
+  ],
   "note": ""
 }
 ```
@@ -191,8 +198,9 @@ Item_Reservation object:
 | Parameter       | Type     | Required?  | Description                                     |
 | -------------   |----------|------------|-------------------------------------------------|
 | `item_id`       | string   | required   | 器材ID                                          |
-| `start_date`    | string   | required   | 開始借用日期，規則範例`2023-10-08`                |
-| `end_date`      | string   | required   | 結束借用時間，規則範例`2023-10-08`                |
+| `start_date`    | string   | required   | 開始借用日期，規則範例`2023-10-11`                |
+| `end_date`      | string   | required   | 結束借用時間，規則範例`2023-10-18`                |
+| `quantity`      | integer  | required   | 借用數量                                         |
 
 Example response:
 
