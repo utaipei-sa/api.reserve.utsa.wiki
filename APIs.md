@@ -151,6 +151,7 @@ Accept-Charset: utf-8
   "submit_time": "2023-10-08T20:19:53.567+08:00",
   "organization": "individual", 
   "contact": "王曉鳴",
+  "dept_grade": "資科二",
   "email": "utsa@go.utaipei.edu.tw",
   "space_reservations": [
     {
@@ -171,6 +172,7 @@ With the following parameters:
 | `submit_time`   | string   | required   | 表單提交時間，規則範例`2023-10-08T20:19:53.567+08:00` |
 | `organization`  | string   | required   | 借用單位（社團／系所／行政單位等）                 |
 | `contact`       | string   | required   | 聯絡人                                          |
+| `dept_grade`    | string   | required   | 聯絡人系級                                       |
 | `email`         | string   | required   | 電子信箱                                         |
 | `space_reservations` | Array | required | 場地預約資料，Space_Reservation物件清單           |
 | `item_reservations` | Array | required  | 物品預約資料，Item_Reservation物件清單            |
