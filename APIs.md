@@ -153,6 +153,7 @@ Accept-Charset: utf-8
   "contact": "王曉鳴",
   "department_grade": "資科二",
   "email": "utsa@go.utaipei.edu.tw",
+  "reason": "迎新活動",
   "space_reservations": [
     {
       "space_id": "652038af1b2271aa002c0a0b",
@@ -181,6 +182,7 @@ With the following parameters:
 | `contact`       | string   | required   | 聯絡人                                          |
 | `department_grade`| string | required   | 聯絡人系級                                       |
 | `email`         | string   | required   | 電子信箱                                         |
+| `reason`        | string   | required   | 借用原因／用途                                   |
 | `space_reservations` | Array | required | 場地預約資料，Space_Reservation物件清單           |
 | `item_reservations` | Array | required  | 物品預約資料，Item_Reservation物件清單            |
 | `note`          | string   |            | 備註                                            |
