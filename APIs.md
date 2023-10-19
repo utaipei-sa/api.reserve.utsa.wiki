@@ -260,7 +260,7 @@ Delete https://utsa.utaipei.edu.tw/api/v1/reserve/reservation/{id}
 Get the data of whether a space is available in a specific time slot.
 
 ```
-GET https://utsa.utaipei.edu.tw/api/v1/reserve/spaceAvailability/{space_id}
+GET https://utsa.utaipei.edu.tw/api/v1/reserve/spaceAvailability/{space_id}?date={yyyy-mm-dd}&time={hh:mm}&duration={hh:mm}
 ```
 
 Example request:
