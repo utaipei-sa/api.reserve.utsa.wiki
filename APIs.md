@@ -157,7 +157,8 @@ Accept-Charset: utf-8
   "space_reservations": [
     {
       "space_id": "652038af1b2271aa002c0a0b",
-      "start_time": "2023-10-17T08:00:00+08:00",
+      "start_date": "2023-10-17",
+      "start_time": "08:00",
       "duration": "04:00"
     }
   ],
@@ -192,7 +193,8 @@ Space_Reservation object:
 | Parameter       | Type     | Required?  | Description                                     |
 | -------------   |----------|------------|-------------------------------------------------|
 | `space_id`      | string   | required   | 場地ID                                          |
-| `start_time`    | string   | required   | 開始借用時間，規則範例`2023-10-08T13:00:00+08:00` |
+| `start_date`    | string   | required   | 開始借用日期，規則範例`2023-10-08`                |
+| `start_time`    | string   | required   | 開始借用時間，規則範例`13:00`                     |
 | `duration`      | string   | required   | 借用時長（單位為小時），規則範例`04:00`            |
 
 Item_Reservation object: 
@@ -283,7 +285,8 @@ Content-Type: application/json; charset=utf-8
 
 {
   "data": {
-    "start_time": "2023-10-09T08:00:00+08:00",
+    "start_date": "2023-10-09",
+    "start_time": "08:00",
     "duration": "04:00", 
     "availability": 1
   }
@@ -294,7 +297,8 @@ Where a SpaceAvailability object is:
 
 | Field       | Type   | Description                                     |
 | ------------|--------|-------------------------------------------------|
-| start_time  | string | An ISO-format date&time string.                 |
+| start_date  | string | An ISO-format date string.                      |
+| start_time  | string | An ISO-format time string.                      |
 | duration    | string | An ISO-format time string.                      |
 | availability| integer| 1:available. 0:unavailable. 2:cooling down.     |
 
@@ -332,12 +336,14 @@ Content-Type: application/json; charset=utf-8
 {
   "data": [
     {
-      "start_time": "2023-10-09T08:00:00+08:00",
+      "start_date": "2023-10-09",
+      "start_time": "08:00",
       "duration": "04:00", 
       "availability": 1
     },
     {
-      "start_time": "2023-10-09T13:00:00+08:00",
+      "start_date": "2023-10-09",
+      "start_time": "13:00",
       "duration": "04:00", 
       "availability": 1
     }
@@ -349,7 +355,8 @@ Where a SpaceAvailability object is:
 
 | Field       | Type   | Description                                     |
 | ------------|--------|-------------------------------------------------|
-| start_time  | string | An ISO-format date&time string.                 |
+| start_date  | string | An ISO-format date string.                      |
+| start_time  | string | An ISO-format time string.                      |
 | duration    | string | An ISO-format time string.                      |
 | availability| integer| 1:available. 0:unavailable. 2:cooling down.     |
 
