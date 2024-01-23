@@ -1,5 +1,6 @@
 See back-end interactive API documentation:  
-http://localhost:3000/docs
+- Swagger UI: http://localhost:3000/docs
+- Redoc: HTTP://localhost:3000/redoc
 
 Don't know how to run? See [README.md](https://github.com/utaipei-sa/reserve.utsa/blob/main/README.md)
 
