@@ -4,8 +4,8 @@ Welcome!
 這項專案是一個面向學生、社團及學校單位的平台，提供預約學生會場地及借用物品的服務。  
 This app is a platform that faces students, clubs, school departments, etc. to reserve the spaces and items managed by UTSA.  
   
-這項專案主要由 JavaScript 撰寫，使用 MongoDB, Express.js, Vue.js, Node.js。  
-It is mainly written in Javascript, using MongoDB, Express.js, Vue.js, and Node.js.  
+這項專案主要由 JavaScript 撰寫，使用 MEVN 實作 (MongoDB, Express.js, Vue.js, Node.js)。  
+It is mainly written in Javascript, using MEVN stack (MongoDB, Express.js, Vue.js, and Node.js).  
   
 以下是一些學習資源：  
 Here are some resources to learn about building the app:
