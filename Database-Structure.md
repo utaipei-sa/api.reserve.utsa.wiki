@@ -11,13 +11,23 @@ Collections (Tables):
         - public_key
 - `reservations`
     - _id
+    - status
+    - history []
+        - submit_timestamp
+        - server_timestamp
+        - type
     - organization: 個人 individual
-    - contact
+    - name
     - email
-    - space []
-        - _id
-    - item []
-        - _id
+    - space_reservations []
+        - space_id
+        - start_datetime
+        - end_datetime
+    - item_reservations []
+        - item_id
+        - start_datetime
+        - end_datetime
+        - reserved_quantity
     - note
 - `spaces`
     - _id
@@ -33,13 +43,13 @@ Collections (Tables):
     - _id
     - space_id: 場地 ID
     - start_datetime: 時段開始時間
-    - duration: 時段時長
+    - end_datetime
     - reserved: 1(被借用) / 0(未被借用)
 - `items_reserved_time`
     - _id
     - item_id: 物品 ID
     - start_datetime: 時段開始時間
-    - duration: 時段時長
+    - end_datetime
     - reserved_quantity: 借用數量
 
 ---
