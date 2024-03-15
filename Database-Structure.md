@@ -39,7 +39,7 @@ Collections (Tables):
     - name: 名稱
         - zh-tw: 繁體中文(台灣)
         - en: 英文
-    - reserved_quantity: 已借用數量
+    - quantity: 數量
 - `spaces_reserved_time`
     - _id
     - space_id: 場地 ID
